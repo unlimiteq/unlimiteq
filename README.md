@@ -17,16 +17,10 @@
 
 ### Featured projects
 
-<a href="https://github.com/unlimiteq/SideScreen">
+<a href="https://github.com/unlimiteq?tab=repositories">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/unlimiteq/unlimiteq/output/project-sidescreen-dark.svg" />
-    <img width="49%" src="https://raw.githubusercontent.com/unlimiteq/unlimiteq/output/project-sidescreen-light.svg" alt="SideScreen" />
-  </picture>
-</a>
-<a href="https://github.com/unlimiteq/osutab">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/unlimiteq/unlimiteq/output/project-osutab-dark.svg" />
-    <img width="49%" src="https://raw.githubusercontent.com/unlimiteq/unlimiteq/output/project-osutab-light.svg" alt="osutab" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/unlimiteq/unlimiteq/output/projects-dark.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/unlimiteq/unlimiteq/output/projects-light.svg" alt="Featured projects" />
   </picture>
 </a>
 
@@ -43,6 +37,16 @@
   <img width="49%" src="https://raw.githubusercontent.com/unlimiteq/unlimiteq/output/languages-light.svg" alt="Most used languages" />
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/unlimiteq/unlimiteq/output/graph-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/unlimiteq/unlimiteq/output/graph-light.svg" alt="Contribution activity" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/unlimiteq/unlimiteq/output/activity-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/unlimiteq/unlimiteq/output/activity-light.svg" alt="Recent activity" />
+</picture>
+
 <br/><br/>
 
 <picture>
@@ -52,4 +56,4 @@
 
 </div>
 
-<!-- Cards are regenerated daily by .github/workflows/profile.yml and published to the `output` branch. -->
+<!-- Cards are regenerated every hour by .github/workflows/profile.yml and published to the `output` branch. -->
