@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="292" viewBox="0 0 880 292" role="img" aria-label="Recent activity">
+<title>Recent activity</title>
+<style>
+  text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+  .fade { opacity: 0; animation: fade .6s ease-out forwards; }
+  .draw { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.6s cubic-bezier(.3,0,.2,1) .2s forwards; }
+  .live { animation: pulse 2s ease-in-out infinite; }
+  @keyframes fade { to { opacity: 1; } }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+  @media (prefers-reduced-motion: reduce) {
+    .fade, .draw, .live { animation: none; opacity: 1; stroke-dashoffset: 0; }
+  }
+</style>
+<rect x="0.5" y="0.5" width="879" height="291" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<text x="28" y="40" font-size="16" font-weight="600" fill="#1f2328">Recent activity</text>
+<circle class="live" cx="170" cy="35" r="4" fill="#3fb950"/>
+<g class="fade" style="animation-delay:0.10s"><line x1="36" y1="92" x2="36" y2="110" stroke="#d0d7de" stroke-width="2"/><path transform="translate(28,72) scale(1.0)" fill="#7c3aed" d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/><text x="56" y="84" font-size="13" fill="#1f2328">Move to rsa 0.10, which closes a timing weakness</text><text x="700" y="84" font-size="12.5" font-weight="600" fill="#7c3aed" text-anchor="end">osutab</text><text x="852" y="84" font-size="12" fill="#818b98" text-anchor="end">1d ago</text></g>
+<g class="fade" style="animation-delay:0.18s"><line x1="36" y1="128" x2="36" y2="146" stroke="#d0d7de" stroke-width="2"/><path transform="translate(28,108) scale(1.0)" fill="#7c3aed" d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/><text x="56" y="120" font-size="13" fill="#1f2328">Link to the case study from the README</text><text x="700" y="120" font-size="12.5" font-weight="600" fill="#7c3aed" text-anchor="end">osutab</text><text x="852" y="120" font-size="12" fill="#818b98" text-anchor="end">1d ago</text></g>
+<g class="fade" style="animation-delay:0.26s"><line x1="36" y1="164" x2="36" y2="182" stroke="#d0d7de" stroke-width="2"/><path transform="translate(28,144) scale(1.0)" fill="#7c3aed" d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/><text x="56" y="156" font-size="13" fill="#1f2328">Add automated tests for the host's logic</text><text x="700" y="156" font-size="12.5" font-weight="600" fill="#7c3aed" text-anchor="end">SideScreen</text><text x="852" y="156" font-size="12" fill="#818b98" text-anchor="end">1d ago</text></g>
+<g class="fade" style="animation-delay:0.34s"><line x1="36" y1="200" x2="36" y2="218" stroke="#d0d7de" stroke-width="2"/><path transform="translate(28,180) scale(1.0)" fill="#7c3aed" d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/><text x="56" y="192" font-size="13" fill="#1f2328">Build the tablet app with Gradle 9.6, Android Gradle plugin 9.5 and K…</text><text x="700" y="192" font-size="12.5" font-weight="600" fill="#7c3aed" text-anchor="end">osutab</text><text x="852" y="192" font-size="12" fill="#818b98" text-anchor="end">1mo ago</text></g>
+<g class="fade" style="animation-delay:0.42s"><line x1="36" y1="236" x2="36" y2="254" stroke="#d0d7de" stroke-width="2"/><path transform="translate(28,216) scale(1.0)" fill="#7c3aed" d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/><text x="56" y="228" font-size="13" fill="#1f2328">Only take patch updates of Rust crates from Dependabot</text><text x="700" y="228" font-size="12.5" font-weight="600" fill="#7c3aed" text-anchor="end">osutab</text><text x="852" y="228" font-size="12" fill="#818b98" text-anchor="end">1mo ago</text></g>
+<g class="fade" style="animation-delay:0.50s"><path transform="translate(28,252) scale(1.0)" fill="#7c3aed" d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/><text x="56" y="264" font-size="13" fill="#1f2328">Build the C# plugins for CodeQL instead of scanning them without a bu…</text><text x="700" y="264" font-size="12.5" font-weight="600" fill="#7c3aed" text-anchor="end">osutab</text><text x="852" y="264" font-size="12" fill="#818b98" text-anchor="end">1mo ago</text></g>
+</svg>
