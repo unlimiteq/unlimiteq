@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220" role="img" aria-label="Most used languages">
+<title>Most used languages</title>
+<style>
+  text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+  .fade { opacity: 0; animation: fade .6s ease-out forwards; }
+  .draw { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.6s cubic-bezier(.3,0,.2,1) .2s forwards; }
+  .live { animation: pulse 2s ease-in-out infinite; }
+  @keyframes fade { to { opacity: 1; } }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+  @media (prefers-reduced-motion: reduce) {
+    .fade, .draw, .live { animation: none; opacity: 1; stroke-dashoffset: 0; }
+  }
+</style>
+<rect x="0.5" y="0.5" width="439" height="219" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<text x="28" y="40" font-size="16" font-weight="600" fill="#1f2328">Most used languages</text>
+<clipPath id="bar"><rect x="28" y="60" width="384" height="10" rx="5"/></clipPath>
+<rect x="28" y="60" width="384" height="10" rx="5" fill="#eaeef2"/>
+<g clip-path="url(#bar)" class="fade"><rect x="28.00" y="60" width="267.41" height="10" fill="#dea584"/><rect x="294.91" y="60" width="60.62" height="10" fill="#7355dd"/><rect x="355.03" y="60" width="23.92" height="10" fill="#A97BFF"/><rect x="378.46" y="60" width="14.04" height="10" fill="#b07219"/><rect x="391.99" y="60" width="11.92" height="10" fill="#f34b7d"/><rect x="403.42" y="60" width="8.34" height="10" fill="#012456"/><rect x="411.26" y="60" width="1.24" height="10" fill="#C1F12E"/></g>
+<g class="fade" style="animation-delay:0.15s"><circle cx="33" cy="98" r="5" fill="#dea584"/><text x="46" y="102" font-size="13" fill="#1f2328">Rust</text><text x="208" y="102" font-size="13" fill="#59636e" text-anchor="end">69.5%</text></g>
+<g class="fade" style="animation-delay:0.22s"><circle cx="233" cy="98" r="5" fill="#7355dd"/><text x="246" y="102" font-size="13" fill="#1f2328">C#</text><text x="408" y="102" font-size="13" fill="#59636e" text-anchor="end">15.7%</text></g>
+<g class="fade" style="animation-delay:0.29s"><circle cx="33" cy="128" r="5" fill="#A97BFF"/><text x="46" y="132" font-size="13" fill="#1f2328">Kotlin</text><text x="208" y="132" font-size="13" fill="#59636e" text-anchor="end">6.1%</text></g>
+<g class="fade" style="animation-delay:0.36s"><circle cx="233" cy="128" r="5" fill="#b07219"/><text x="246" y="132" font-size="13" fill="#1f2328">Java</text><text x="408" y="132" font-size="13" fill="#59636e" text-anchor="end">3.5%</text></g>
+<g class="fade" style="animation-delay:0.43s"><circle cx="33" cy="158" r="5" fill="#f34b7d"/><text x="46" y="162" font-size="13" fill="#1f2328">C++</text><text x="208" y="162" font-size="13" fill="#59636e" text-anchor="end">3.0%</text></g>
+<g class="fade" style="animation-delay:0.50s"><circle cx="233" cy="158" r="5" fill="#012456"/><text x="246" y="162" font-size="13" fill="#1f2328">PowerShell</text><text x="408" y="162" font-size="13" fill="#59636e" text-anchor="end">2.0%</text></g>
+<g class="fade" style="animation-delay:0.57s"><circle cx="33" cy="188" r="5" fill="#C1F12E"/><text x="46" y="192" font-size="13" fill="#1f2328">Batchfile</text><text x="208" y="192" font-size="13" fill="#59636e" text-anchor="end">0.2%</text></g>
+</svg>
